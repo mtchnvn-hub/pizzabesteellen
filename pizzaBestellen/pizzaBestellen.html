@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza bestellen.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="opening">
+        <h1> Maak hier jouw pizza.</h1>
+        <h2> Maak keuzes aan de hand van de opgegeven opties.</h2>
+    </div>
+
+    <form>
+    
+    <div class="groep">
+    <h2>Soort deeg</h2>
+    Wit<input type = "radio" name = "soortDeeg" value = "Wit">
+    Grijs<input type = "radio" name = "soortDeeg" value = "Grijs">
+    Donker<input type = "radio" name = "soortDeeg" value = "Donker">
+    Volkoren<input type = "radio" name = "soortDeeg" value = "Volkoren">
+    </div>
+
+    <div class="groep">
+    <h2>Dikte korst</h2>
+    <p>Dun ( +-0.5cm ) <input type = "radio" name = "dikteKorst" value = "dun"></p>
+
+    <p>Middelmatig ( +-1cm ) <input type = "radio" name = "dikteKorst" value = "middelmatig"></p>
+
+    <p>Dik ( +-1.5cm ) <input type = "radio" name ="dikteKorst" value = "dik"></p>
+
+    <p>Extra dik ( +-2cm ) <input type = "radio" name = "dikteKorst" value = "extradik"></p>
+    </div>
+
+    <div class="groep">    
+    <h2>Soort korst</h2>
+    <p>Wil je een gevulde korst?</p>
+    <p>Gevuld<input type = "radio" name = "soortKorst" value = "gevuld"></p>
+
+    <p>Niet gevuld <input type = "radio" name = "soortKorst" value = "nietgevuld"></p>
+    
+    <p>Indien gevuld is geselecteert!<br> <select name = "gevuldekorst">
+                                        <option value = "Kaas">Kaas</option>
+                                        <option value = "chili">Chili</option>
+                                        <option value = "rund">Rund</option>
+                                        <option value = "kruidenboter">Kruidenboter</option>
+    </select>
+    </p>
+    </div>
+
+
+    <div class="groep">
+    <h2>Kies een pizza of stel een samen.</h2>
+    <p>Wil je zelf samen stellen of kies je een uit het menu?</p>
+    <p>zelf samenstellen. <input type = "radio" name = "soortpizza" value = "samenstellen"></p>
+    <p>Keuze uit het menu. <input type = "radio" name = "soortpizza" value = "menukeuze">
+    <select name = "soortpizza">
+    <option value = "margarita">Margarita</option>
+    <option value = "tonno">Tonno</option>
+    <option value = "quatroformaggio">Quatro formaggio</option>
+    <option value = "salamipicante">Salami picante</option>
+    <option value = "diavola">Diavola</option>
+    <option value = "cappriciosa">Cappriciosa</option>
+    <option value = "marinara">Marinara</option>
+    </select></p>
+    </div>
+
+    <div class="groep">
+    <h2>Kies de saus op jou pizza.</h2>
+        <p>
+        Tomatensaus.<input type = "radio" value = "tomatensaus"><br>
+        Witte saus. <input type = "radio" value = "wittesaus"><br>
+        Pesto. <input type = "radio" value = "pesto"><br>
+        BBQ. <input type = "radio" value = "bbqsaus"><br>
+        Knoflooksaus. <input type = "radio" value = "knoflooksaus">
+        </p>
+    </div>
+
+    <div class="groep">
+    <h2>Kies je soort kaas.</h2><br>
+        <p>
+        Mozzarella. <input type = "radio" value = "mozarella"><br>
+        Parmezaan. <input type = "radio" value = "parmezaan"><br>
+        Gorgonzola. <input type = "radio" value = "gorgonzola"><br>
+        Cheddar. <input type = "radio" value = "cheddar"><br>
+        Ricotta. <input type = "radio" value = "ricotta"><br>
+        </p>
+        </div>
+
+        <div class="groep">
+    <h2>Kies je soort vlees.</h2><br>
+        <p>
+        Pepperoni. <input type = "radio" value = "pepperoni"><br>
+        Salami. <input type = "radio" value = "salami"><br>
+        Tonijn. <input type = "radio" value = "tonijn"><br>
+        Makreel. <input type = "radio" value = "makreel"><br>
+        Kip. <input type = "radio" value = "kip"><br>
+        Rund. <input type = "radio" value = "rund"><br>
+        Shoarma. <input type = "radio" value = "shoarma"><br>
+        Ansjovis. <input type = "radio" value = "ansjovis"><br>
+        Zalm. <input type = "radio" value = "zalm"><br>
+        </p >
+        </div>
+
+        <div class="groep">
+    <h2>Kies je soort groenten.</h2>
+        <ul>
+        <li>ui. <input type = "checkbox" value = "ui"><input type="number" min="0" max="3"></li>
+
+        <li>Olijven. <input type = "checkbox" value = "olijven"><input type = "number" min="0" max="3"></li>
+
+        <li>Look. <input type = "checkbox" value = "look"><input type="number" min="0" max="3"></li>
+
+        <li>Paprika. <input type = "checkbox" value = "paprika"><input type="number" min="0" max="3"></li>
+
+        <li>Champignons. <input type = "checkbox" value = "champignons"><input type="number" min="0" max="3"></li>
+
+        <li>Spinazie. <input type = "checkbox" value = "spinazie"><input type="number" min="0" max="3"></li>
+
+        <li>Tomaat. <input type = "checkbox" value = "tomaat"><input type="number" min="0" max="3"></li>
+
+        <li>Courgette. <input type = "checkbox" value = "courgette"><input type="number" min="0" max="3"></li>
+        </ul>
+        </div>
+
+        <div class="groep">
+    <h2>Kies je toppings.</h2>
+        <ul>  
+            <li>Riccola. <input type = "checkbox" value = "ui"><input type="number" min="0" max="3"></li>
+
+            <li>Parmaham. <input type = "checkbox" value = "ui"><input type="number" min="0" max="3"></li>
+
+            <li>Truffelolie. <input type = "checkbox" value = "ui"><input       type="number" min="0" max="3"></li>
+
+            <li>Chili/honing. <input type = "checkbox" value = "ui"><input type="number" min="0" max="3"></li>
+
+            <li>Basilicum. <input type = "checkbox" value = "ui"><input type="number" min="0" max="3"></li>
+        </ul>
+        </div>
+    </form>
+    
+
+
+</body>
+</html>

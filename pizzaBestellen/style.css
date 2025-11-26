@@ -1,0 +1,53 @@
+html{
+    font-family:verdana,helvetica,arial,serif
+}
+head{
+margin: 0 auto;
+background-color:darkgreen;
+}
+
+body{
+background-image:url(images/pizzas.png);
+margin: 0 auto;
+color:black;
+padding:30px;
+}
+
+.opening{
+    
+    padding:5px;
+    margin: 10px auto;
+    text-align: center;
+}
+h1{
+background-color: orange;
+color: white;
+padding:15px;
+border-color:red;
+border-width:7px;
+border-radius:50px;
+border-style:solid;
+text-align:center;
+}
+
+h2{
+    background-color:red;
+    color:yellow;
+    padding:10px;
+    border-color:gold;
+    border-width:auto;
+    border-style:solid ;
+    border-radius:20px;
+}
+
+.groep {
+    border-color:grey;
+    border-width:5px;
+    border-radius:15px;
+    border-style:solid;
+    padding:5px;
+    margin: 10px auto;
+    background-color: lightgoldenrodyellow;
+    text-align: center;
+    font-weight:500;
+}
